@@ -1,5 +1,3 @@
-"""Clean the original Auto MPG CSV without modifying it."""
-
 import csv
 import statistics
 import sys
