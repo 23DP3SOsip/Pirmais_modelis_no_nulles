@@ -1,6 +1,9 @@
 AVOTS
 
 Sākotnējais datu avots:
+https://archive.ics.uci.edu/dataset/9/auto+mpg
+
+CSV spoguļa repozitorijs:
 https://github.com/mwaskom/seaborn-data
 
 CSV fails:
